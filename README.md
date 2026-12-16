@@ -1,5 +1,10 @@
 # SuperPollo – Microservicios (Spring Boot + Kotlin)
 
+**Autor:** Jorge Garcia ([SrJorg](https://github.com/SrJorg)) · DSY1105 Evaluación Final Transversal
+
+- App Android: https://github.com/SrJorg/SuperPollo-App
+- Tablero Trello: https://trello.com/b/yuysfs6f/superpollo-eft
+
 | Servicio | Puerto | Base de datos (MySQL) |
 |---|---|---|
 | usuarios-service | 8081 | `superpollo_usuarios` |
